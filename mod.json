@@ -1,14 +1,14 @@
 {
-  "geode": "4.10.0",
+  "geode": "6.1.0",
   "gd": {
-    "win": "2.2074",
-    "mac": "2.2074",
-    "ios": "2.2074",
-    "android": "2.2074"
+    "win": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091",
+    "android": "2.2091"
   },
   "id": "bluetoadmaker.autooption",
   "name": "Auto Options",
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "developer": "BlueToadMaker",
   "description": "Places option triggers in such a way that you can make the game auto by holding",
   "tags": ["editor", "offline", "enhancement"],
@@ -18,7 +18,7 @@
   },
   "issues": {
     "info": "Report issues on the GitHub repo",
-    "url": "https://github.com/BlueToadMakerr/Auto-Options/issues"
+    "url": "https://github.com/AlexFLAVIUS35/Auto-Options/issues"
   },
   "settings": {
     "custom-setting-value": {
