@@ -82,6 +82,8 @@ class $modify(MyEditorLayer, LevelEditorLayer) {
         LevelEditorLayer::onPlaytest();
     }
 
+#ifndef GEODE_IS_IOS
+    // These hooks are unavailable in the current iOS bindings.
     void onResumePlaytest() {
         if (g_toggleBtn) g_toggleBtn->setVisible(false);
         LevelEditorLayer::onResumePlaytest();
@@ -91,6 +93,7 @@ class $modify(MyEditorLayer, LevelEditorLayer) {
         if (g_toggleBtn) g_toggleBtn->setVisible(true);
         LevelEditorLayer::onPausePlaytest();
     }
+#endif
 
     void onStopPlaytest() {
         if (g_toggleBtn) g_toggleBtn->setVisible(true);
